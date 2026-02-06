@@ -1,0 +1,284 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffe5f1 50%, #ffd9e8 100%);
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.content {
+  text-align: center;
+  z-index: 10;
+  position: relative;
+}
+
+.title {
+  font-size: 3.5rem;
+  color: #d63384;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+  animation: fadeInDown 1s ease;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: #e91e63;
+  margin-bottom: 2rem;
+  animation: fadeInUp 1s ease;
+}
+
+.imageSection {
+  margin-bottom: 2rem;
+  animation: fadeInDown 1s ease;
+}
+
+.imageContainer {
+  margin: 0 auto 2rem;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(214, 51, 132, 0.3);
+  max-width: 500px;
+  width: 100%;
+  animation: scaleIn 0.5s ease;
+}
+
+.valentineImage {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+.buttonContainer {
+  position: relative;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  min-height: 200px;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.yesButton {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border: none;
+  padding: 1.2rem 3rem;
+  font-size: 1.5rem;
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  font-weight: bold;
+  z-index: 20;
+  position: relative;
+  animation: pulse 2s infinite;
+}
+
+.yesButton:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.yesButton:active {
+  transform: scale(0.95);
+}
+
+.noButton {
+  background: linear-gradient(135deg, #ff9ec5 0%, #ff7eb3 100%);
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.3rem;
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(214, 51, 132, 0.3);
+  font-weight: bold;
+  z-index: 15;
+  white-space: nowrap;
+}
+
+.noButton:hover {
+  transform: scale(1.05);
+}
+
+
+.successContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffe5f1 50%, #ffd9e8 100%);
+  padding: 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+.successContent {
+  text-align: center;
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  animation: scaleIn 0.5s ease;
+}
+
+
+.successTitle {
+  font-size: 2.5rem;
+  color: #f5576c;
+  margin-bottom: 1.5rem;
+  animation: fadeInDown 0.5s ease;
+}
+
+.imageContainer {
+  margin: 2rem 0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: scaleIn 0.5s ease;
+}
+
+.valentineImage {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.successMessage {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  animation: fadeInUp 0.5s ease;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(10deg);
+  }
+}
+
+.catStickerContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffe5f1 50%, #ffd9e8 100%);
+  padding: 20px;
+  animation: fadeIn 0.3s ease;
+}
+
+.catStickerContent {
+  text-align: center;
+  animation: scaleIn 0.3s ease;
+}
+
+.catStickerImage {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: bounce 1s infinite;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .yesButton,
+  .noButton {
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+  }
+  
+  .successContent {
+    padding: 2rem;
+  }
+  
+  .successTitle {
+    font-size: 2rem;
+  }
+  
+  .successMessage {
+    font-size: 1rem;
+  }
+}
